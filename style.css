@@ -200,6 +200,12 @@ p { color: var(--muted); }
 .proof-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
 .proof-row img, .proof-row .image-fallback { width: 100%; height: 150px; min-height: 150px; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); }
 .small-fallback { font-size: .68rem; }
+.proof-row .sertifaja {
+    display: none;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 12px; width: 100%; height: 150px; min-height: 150px; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); background: var(--surface);
+}
 
 /* Experience */
 .timeline { border-top: 1px solid var(--border); }
